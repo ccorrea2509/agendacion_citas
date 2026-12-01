@@ -46,7 +46,7 @@ const mainNavItems: NavItem[] = [
     },
     {
         title: 'Ingresos',
-        href: '/dashboard',
+        href: '/ingresos',
         icon: Coins,
     },
 ];

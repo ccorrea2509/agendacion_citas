@@ -14,4 +14,10 @@ class AsignacionCita extends Model
     {
         return $this->belongsTo(User::class, 'id_user', 'id');
     }
+
+    public function procedimientos()
+    {
+        return $this->hasMany(Procedimiento::class, 'id_cita', 'id');
+    }
 }
+
